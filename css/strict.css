@@ -302,3 +302,6 @@ html .navy .goals strong { color: #fff; font-size: clamp(3.4rem, 7.4vw, 6.75rem)
 @media (max-width: 899px) {
   .geo { width: 125vw; height: 125vw; right: -34vw; top: auto; bottom: -14vw; margin: 0; }
 }
+
+/* Метка пробного адреса */
+.test-label { position: fixed; left: 12px; bottom: 12px; z-index: 30; margin: 0; padding: 7px 12px; background: #fff; color: #04113d; border: 1px solid #04113d; font-size: .8125rem; font-weight: 600; line-height: 1.2; pointer-events: none; }
