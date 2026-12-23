@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#04113d">
+<title>Цифровые основы Таджикистана</title>
+<meta name="description" content="Центр реализации проектов цифровых основ Таджикистана: цифровая инфраструктура, государственные онлайн-услуги и цифровые навыки.">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/strict.css">
+<script src="js/motion.js"></script>
+</head>
+<body>
+<button class="skip" id="skip">Перейти к содержанию</button>
+<div class="sky" aria-hidden="true"><svg class="geo" viewBox="0 0 1000 1000"><g class="slow"><circle class="ring" cx="500" cy="500" r="398"/><circle class="dot" cx="218" cy="218" r="22"/></g><g><path class="wedge" d="M1010 40 1080 330 505 500z"/><path class="beam" d="M150 905 700 1050 690 1088 140 943zM240 985 620 1085 614 1108 234 1008z"/><path class="line" d="M-60 1010 1090 -30M-20 1040 1130 0"/></g></svg></div>
+<canvas id="scene" aria-hidden="true"></canvas>
+
+<header class="top">
+  <a class="brand" href="#/">
+    <img src="img/emblem.svg" alt="Государственный герб Республики Таджикистан" width="46" height="46">
+    <span><b>Цифровые основы Таджикистана</b>Исполнительный аппарат Президента РТ</span>
+  </a>
+  <nav id="nav" aria-label="Основное меню">
+    <a href="#/project">О проекте</a>
+    <a href="#/build">Что создаём</a>
+    <a href="#/news">Новости</a>
+    <a href="#/notices">Объявления</a>
+    <a href="#/structure">Структура</a>
+    <a href="#/symbols">Символы</a>
+    <a href="#/faq">Вопросы</a>
+    <a href="#/contacts">Контакты</a>
+    <a class="cta" href="#/appeals">Обращение</a>
+    <span class="tools">
+      <button id="size-btn" aria-label="Увеличить размер текста">А+</button>
+      <button id="contrast-btn" aria-pressed="false" aria-label="Высокий контраст"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+    </span>
+  </nav>
+  <div class="lang" id="lang">
+    <button id="lang-btn" aria-expanded="false" aria-controls="lang-list" aria-label="Выбор языка"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3.500 6 3.500 9s-.5 6-3.500 9c-3-3-3.500-6-3.500-9S9 6 12 3z"/></svg><span>РУ</span></button>
+    <div id="lang-list"><button lang="tg">Тоҷикӣ</button><button lang="ru">Русский</button><button lang="en">English</button></div>
+  </div>
+  <button id="menu-btn" class="menu-btn" aria-expanded="false" aria-controls="nav"><i></i><span>Меню</span></button>
+</header>
+
+<main id="main" tabindex="-1"><noscript>Для работы сайта включите JavaScript.</noscript></main>
+
+<footer class="foot">
+  <div class="foot-top">
+    <p>ГУ «Центр реализации проектов цифровых основ Таджикистана» Исполнительного аппарата Президента Республики Таджикистан</p>
+    <div><a href="tel:+992372234005">+992 (37) 223-40-05</a><a href="mailto:info@dt.tj">info@dt.tj</a><span>г. Душанбе, улица Шохтемур, 59</span></div>
+    <div><a href="https://t.me/tajikistandigitalfoundations">Telegram</a><a href="https://www.facebook.com/profile.php?id=61588354015925">Facebook</a><a href="https://www.instagram.com/picdigitaltajikistan">Instagram</a></div>
+    <div><a href="https://president.tj/">Президент Республики Таджикистан</a><a href="https://www.worldbank.org/">Всемирный банк</a><a href="https://www.eda.admin.ch/countries/tajikistan/en/home/representations/cooperation-office.html">Швейцарское сотрудничество</a></div>
+  </div>
+  <p class="foot-links"><a href="#/symbols">Государственные символы</a><a href="#/privacy">Политика конфиденциальности</a></p>
+  <small>© 2026 Центр реализации проектов цифровых основ Таджикистана</small>
+</footer>
+
+<div id="wipe" class="wipe" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b></b></div>
+<div id="live" class="sr" aria-live="polite"></div>
+<script src="js/lang.js"></script>
+<script src="js/anthem.js"></script>
+<script src="js/data.js"></script>
+<script src="js/building.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
